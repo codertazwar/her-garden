@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Her Garden: a 3D garden of flowers that never wilts, made entirely with code." />
+    <title>Her Garden 🌸</title>
+    <script>
+      // Bare URL opens the reel with the typing code (as posted).
+      // Use /?garden for the interactive garden, /?reel for the reel without code.
+      if (!location.search) history.replaceState(null, '', '/?reel&code')
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
